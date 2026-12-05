@@ -2,7 +2,7 @@
 
 **Gameplay Programmer | Software Developer | Indie Game Developer**
 
-Based in Charlotte, North Carolina
+Based in Raleigh, North Carolina
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shelby-leggott/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-333333?style=flat-square&logo=googlechrome&logoColor=white)](https://sites.google.com/view/shelby-leggott/)
